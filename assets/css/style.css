@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #006699;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #006699;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #006699;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #004d66;
+}
+
+/* =========================
+   LINKS
+========================= */
+a {
+    color: #006699;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   ERROR / SUCCESS MESSAGES
+========================= */
+.error {
+    background: #ffe0e0;
+    color: #b30000;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.success {
+    background: #e0ffe6;
+    color: #007a33;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+.dashboard {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.nav a {
+    margin-left: 10px;
+    padding: 8px 12px;
+    background: #006699;
+    color: white;
+    border-radius: 5px;
+}
+
+.nav a:hover {
+    background: #004d66;
+}
+
+/* =========================
+   DASHBOARD HEADER CARD
+========================= */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #006699;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.dashboard-header h2 {
+    margin: 0;
+    color: white;
+}
+
+.dashboard-header .user-info {
+    text-align: right;
+    font-size: 14px;
+}
+
+/* =========================
+   STATS CARDS
+========================= */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #006699;
+}
+
+/* =========================
+   QUICK NAVIGATION BUTTONS
+========================= */
+.nav-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-buttons a {
+    padding: 10px 15px;
+    background: #006699;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-buttons a:hover {
+    background: #004d66;
+}
+
+/* =========================
+   TABLE ENHANCEMENT (DASHBOARD LISTS)
+========================= */
+.table-container {
+    margin-top: 25px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.table-container h3 {
+    margin-bottom: 10px;
+    color: #006699;
+}
+
+/* =========================
+   BADGES (STATUS)
+========================= */
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    color: white;
+}
+
+.badge.pending {
+    background: orange;
+}
+
+.badge.completed {
+    background: green;
+}
+
+.badge.cancelled {
+    background: red;
+}
+
+/* =========================
+   TABLE (FOR FUTURE MODULES)
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background: #006699;
+    color: white;
+}
+
